@@ -5,7 +5,10 @@ under construction
 
 ## 1.StartVive
 
-This component runs the core communication with your actual Vive devices through SteamVR. So after started your steamvr application, please add this component into your gh canvas first.
+This component runs the core communication with your actual Vive devices through SteamVR. So after started your steamvr application, please add this component into your gh canvas first. <br>
+
+The  `Msg` gives you tracking info once you successfully start Vive, otherwise gives you error messages.<br>
+The  `Vive` is the core that you have to pass to other tracking device components.
 
 *HINT: If you installed your steamvr in default position in your windows, as a shortcut you can run steamvr by right-click this component and choose ```RunSteamVR```.*
 
