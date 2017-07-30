@@ -33,7 +33,7 @@ This component has also same functions as mentioned above. But since current Ste
 
 ### Controller1, Controller2
 The controller component gives you more information. Except pose, it also gives you the state of trigger and touchpad, Whether trigger is pressed, clicked and the value from 0 to 1 indicates how much you have pressed. 1 means fully pressed, i.e clicked. Also same information about touchpad, except that touchpad returns two values x,y representing horizontal and vertical from -1 to 1. 1 means rightmost or topmost.
-https://raw.githubusercontent.com/ccc159/ViveTrack/master/ViveTrack/utils/6.controller.PNG
+![](https://raw.githubusercontent.com/ccc159/ViveTrack/master/ViveTrack/utils/6.controller.PNG)
 
 ## 3.CalibrateOrigin
 
